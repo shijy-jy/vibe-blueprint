@@ -1,0 +1,13 @@
+{
+  "name": "com.vibeblueprint.editor",
+  "displayName": "Vibe Blueprint",
+  "version": "1.0.1",
+  "description": "Shader design and learning whiteboard with opt-in, local MCP collaboration.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
+}
